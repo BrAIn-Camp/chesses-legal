@@ -50,17 +50,18 @@
 <main>
 
 <h1>Chesses Privacy Policy</h1>
-<p class="meta">Effective November 23, 2026 · Brain Camp LLC</p>
+<p class="meta">Effective December 26, 2026 · Brain Camp LLC</p>
 
 <div class="summary">
   <strong>The short version</strong>
   <ul>
-    <li>Playing offline (against the AI, Pass &amp; Play, or the campaign) sends nothing to us. It all stays on your phone.</li>
-    <li>Online play needs a little data: an anonymous account ID, your games, and a token so we can tell you when it's your turn.</li>
+    <li>Your offline games (against the AI, Pass &amp; Play, or the campaign) stay on your phone. Once you have an online account, your campaign unlocks and Gambit progress are saved with it too.</li>
+    <li>Online play needs a little data: an anonymous account ID, your games, when you were last seen in them, and a token so we can tell you when someone joins your game.</li>
+    <li>Other players see your display name, your portrait and, if you play rated games, your rating.</li>
     <li>Signing in with Google is optional. If you do, we receive your name, email address and profile picture link.</li>
-    <li>No ads. No analytics or tracking. We never sell your data.</li>
-    <li>If the app crashes, it sends us a crash report so we can fix the bug. It doesn't identify you.</li>
-    <li>You can delete your online data at any time in the app (Settings → Online Account), or by emailing <a href="mailto:braincampwa@gmail.com">braincampwa@gmail.com</a>.</li>
+    <li>No ads. No tracking of what you do for analytics or marketing. We never sell your data.</li>
+    <li>If the app crashes or hits certain errors, it sends us a report so we can fix the bug. It doesn't include your name, email address or online account.</li>
+    <li>You can delete your online data at any time in the app (Settings → Online → Manage Account), or by emailing <a href="mailto:braincampwa@gmail.com">braincampwa@gmail.com</a>.</li>
   </ul>
 </div>
 
@@ -70,46 +71,63 @@
 <h2>What we collect, and when</h2>
 
 <h3>Offline play</h3>
-<p>Games against the AI, Pass &amp; Play, the campaign, your settings and your saved games are stored only on your device. We do not receive them.</p>
+<p>Games against the AI, Pass &amp; Play, the campaign, your settings and your saved games are stored on your device. We do not receive them, with one exception: once you have an online account (see below), your campaign unlocks and Gambit progress are also saved with it.</p>
+<p>If backup is turned on in your phone's settings, Android may keep a copy of the app's data in your own Google account. We cannot see that copy.</p>
 
 <h3>Online play</h3>
 <p>The first time you open Online, the app creates an anonymous account for you through Google Firebase Authentication. It has a random ID and no name or email attached. With it we store:</p>
 <ul>
-  <li><strong>Your games:</strong> the variant, every move, which account played which side, the result, invite codes, and when the game was created and last played.</li>
-  <li><strong>A notification token</strong> (Firebase Cloud Messaging), so we can tell you when it's your turn or your opponent offers a draw.</li>
+  <li><strong>Your games:</strong> the variant, every move and when it was made, the turn clocks, which account played which side, draw and rematch offers, the result and whether the players' apps agreed on it, invite codes, and when the game was created, started and last played.</li>
+  <li><strong>Your display name and portrait:</strong> each online game, public or private, stores the name and portrait your opponent sees. The name is your first name if you signed in with Google, otherwise a randomly generated name such as "TallFrog". The portrait is a character from the game, unless you choose to use your Google photo.</li>
+  <li><strong>When you were last seen in a game:</strong> while you have an online game open, or are waiting for someone to join yours (even from another app), the app checks in about every 10 seconds. We store the time of the latest check-in, and whether and when you left. This is how a game can tell that a player has gone. It covers only that game, not the rest of the app.</li>
+  <li><strong>Your rating:</strong> if you and your opponent are both signed in with Google and the game is rated, we store your rating, how many rated games you have played, when the rating last changed, and how each rated game changed it. Public games between two signed-in players are rated; private games are rated only if the host has turned that on.</li>
+  <li><strong>Players you block:</strong> if you choose not to be matched with someone, your phone keeps their account ID and display name. The account IDs are also stored with each game you host, so those players cannot join it.</li>
+  <li><strong>A notification token</strong> (Firebase Cloud Messaging), so we can tell you when someone joins a game you are hosting, or that you have left a game and have a few seconds to come back.</li>
   <li><strong>Your progress:</strong> campaign unlocks and Gambit progress, saved with your account so they are not lost if you reinstall or change phones.</li>
-  <li><strong>Public lobby name:</strong> if you host a <em>public</em> game, it is listed for other players with a display name. That is your first name if you signed in with Google, otherwise a randomly generated name such as "TallFrog". Private games are never listed.</li>
-  <li><strong>Fair-play reports:</strong> if the app detects a move that breaks the rules, it records the game, the move number and the account that sent it, so we can investigate cheating.</li>
+  <li><strong>Public lobby listing:</strong> if you host a <em>public</em> game, it is listed for other players with your display name, portrait and rating while you wait for an opponent. Private games are never listed.</li>
+  <li><strong>Fair-play reports:</strong> if the app detects a move that breaks the rules, it records the game, the move number, the account that sent it and the time, so we can investigate cheating.</li>
 </ul>
 
 <h3>Signing in with Google (optional)</h3>
-<p>If you choose to sign in with Google, Google shares your name, email address, profile picture link and Google account ID with us. We use them to keep your online account and progress across devices, to show your picture in the app, and to show your first name (never your full name or email) as your lobby name when you host a public game.</p>
+<p>If you choose to sign in with Google, Google shares your name, email address, profile picture link and Google account ID with us. We use them to keep your online account and progress across devices, to show your picture to you in the app, and to show your first name (never your full name or email) to the players you meet online: your opponents, and anyone looking at the lobby while you host a public game. Other players see your Google photo only if you turn on "Use my Google photo", which is off by default. Games you have already played keep the name and portrait they were played with.</p>
 
 <h3>Scanning invite QR codes</h3>
-<p>Scanning a QR code uses Google Play services' code scanner. The camera image is processed by Google on your device; we never receive it, and Chesses does not ask for camera permission.</p>
+<p>Scanning a QR code uses Google Play services' code scanner. The camera image is processed by Google on your device; we never receive it, and Chesses does not ask for camera permission. The scanner sends Google technical information about how it performed, such as your device model, the app's version, a device or installation identifier, and any error codes.</p>
 
-<h3>Crash reports</h3>
-<p>If Chesses crashes, it sends a crash report to us through Google Firebase Crashlytics. A report contains the technical details of the crash (which part of the app failed and what it was doing at the time), your device model, Android version, the app's version, and a random ID for this installation of the app. It does not contain your name, email address, online account, games, or anything you have typed. We use crash reports only to find and fix bugs, and Crashlytics keeps them for 90 days.</p>
+<h3>Crash and error reports</h3>
+<p>If Chesses crashes, or the campaign has to ignore an action that should not have been possible, it sends a report to us through Google Firebase Crashlytics. A report contains the technical details of the problem (which part of the app failed and what it was doing at the time, which can include a detail of your campaign run such as the item involved), the state of the device (such as free memory and screen orientation), your device model, Android version, the app's version, and random IDs for this installation of the app. It does not contain your name, email address, online account, online games, or anything you have typed.</p>
+<p>So that we can tell how common crashes are, Crashlytics also records that the app was opened, with your device model, Android version, app version and type of network connection. We use all of this only to find and fix bugs. Crashlytics keeps reports and their IDs for 90 days before it starts deleting them.</p>
+
+<h3>Technical data Google handles for us</h3>
+<ul>
+  <li><strong>Installation ID:</strong> the Firebase software in Chesses creates a random ID for each installation of the app, whether or not you play online. Notifications and crash reports use it. It does not identify you or your phone by itself.</li>
+  <li><strong>IP address:</strong> Google's servers receive your IP address when the app connects to them. For signing in, Google logs it for a few weeks to prevent abuse. We do not use it to work out where you are.</li>
+  <li><strong>Server logs:</strong> our server code writes technical logs that can include your random account ID and a game's ID. They are used to fix problems and are deleted automatically, by default after 30 days.</li>
+</ul>
 
 <h3>Diagnostics</h3>
 <p>The app may also keep a short log of errors on your device. It is never sent automatically. It can only be shared through a hidden developer tool, by you, to wherever you choose.</p>
 
 <h3>What we do not collect</h3>
-<p>We do not collect your location, contacts, photos, files, browsing history, or advertising ID. There are no ads and no analytics or tracking tools in Chesses.</p>
+<p>We do not collect your location, contacts, the photos or files on your phone, browsing history, or advertising ID. There are no ads in Chesses, and no tools that track what you do for analytics or marketing.</p>
 
 <h2>How we use it</h2>
 <ul>
   <li>To run online games between players and deliver moves.</li>
-  <li>To send turn and draw-offer notifications.</li>
+  <li>To notice when a player has left, so a game can be ended fairly.</li>
+  <li>To work out ratings from rated games.</li>
+  <li>To tell you when someone joins your game, or when you need to come back to one.</li>
   <li>To keep your progress tied to your account.</li>
   <li>To list public games in the lobby.</li>
+  <li>To keep apart players who have been blocked.</li>
   <li>To detect and investigate cheating.</li>
+  <li>To find and fix bugs.</li>
 </ul>
 <p>We do not use your data for advertising, and we do not sell or rent it.</p>
 
 <h2>Who can see it</h2>
 <ul>
-  <li><strong>Other players</strong> see the moves of games you play with them. Players browsing the lobby see your public games and their lobby name.</li>
+  <li><strong>Other players</strong> you play with see your moves, display name, portrait and rating, and whether you are still there. Players browsing the lobby see the same name, portrait and rating on public games you are hosting. Your rating and last-seen times are not secret: the app of any player who has your account ID or the game's ID can read them.</li>
   <li><strong>Google</strong> stores and processes the data for us as our service provider (Firebase, part of Google Cloud). Google's handling is described in the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
   <li>We may disclose data if the law requires it.</li>
 </ul>
@@ -118,9 +136,19 @@
 <p>Online data is stored on Google Cloud servers, which may be in the United States or other countries. It is encrypted in transit, and security rules limit each account to what it needs: for example, nobody can browse other players' private games.</p>
 
 <h2 id="delete-your-data">Deleting your data</h2>
-<p>To delete your online account and everything stored with it (games, progress, notification token, Google sign-in details), open Chesses and go to <strong>Settings → Online Account → Delete my online data</strong>. It takes effect immediately. If you no longer have the app, email <a href="mailto:braincampwa@gmail.com?subject=Delete%20my%20Chesses%20data">braincampwa@gmail.com</a> with the subject "Delete my Chesses data". If you can, include your lobby name or the invite code of a recent game so we can find your account. We will delete it within 30 days and confirm by email. Moves in games you played against other players are removed along with your account.</p>
-<p>Offline data lives only on your phone; uninstalling Chesses removes it.</p>
-<p>Online games that nobody plays for 30 days are closed automatically, and open games nobody joins are closed after 7 days.</p>
+<p>To delete your online account and what is stored with it (games, last-seen times, rating, progress, notification token, fair-play reports about you, Google sign-in details), open Chesses and go to <strong>Settings → Online → Manage Account → Delete my online data</strong>. It is removed from our database straight away; Google can take up to 180 days to finish clearing account details from its backups. If you no longer have the app, email <a href="mailto:braincampwa@gmail.com?subject=Delete%20my%20Chesses%20data">braincampwa@gmail.com</a> with the subject "Delete my Chesses data". If you can, include your display name or the invite code of a recent game so we can find your account. We will delete it within 30 days and confirm by email. Games you played against other players are removed along with your account, so they disappear for your opponents too.</p>
+<p>A few things are left behind:</p>
+<ul>
+  <li>Used invite codes, which hold only the ID of a deleted game.</li>
+  <li>Your old random account ID, if another player blocked you. Their phone also keeps the display name you had then (your first name, if you had signed in with Google), so they can manage their own list.</li>
+  <li>Crash reports, installation IDs and server logs, which are described above.</li>
+</ul>
+<p>If you played as a guest and then signed in to a Google account you had already used with Chesses, the guest account is separate and the button does not delete it. Email us to have it deleted.</p>
+<p>Offline data on your phone is removed when you uninstall Chesses. A backup in your Google account, if you have one, is managed in your phone's or Google account's settings.</p>
+
+<h2>How long we keep it</h2>
+<p>We keep your online account, its progress and rating, and your games until you delete them. Uninstalling the app does not delete them.</p>
+<p>A daily clean-up closes games that will not be finished: a game in progress once neither player has been seen for a day, and an open game once nobody has joined it for a day. Closing a game ends it but does not delete it.</p>
 
 <h2>Children</h2>
 <p>Chesses is designed for players 13 and older. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has signed in or played online, contact us and we will delete the data.</p>
